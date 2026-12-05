@@ -1,5 +1,7 @@
 # Ladybird Builds
 
+**Ladybird now publishes its own builds. Download them from [ladybird.org/download](https://ladybird.org/download/).** This repository is archived and no longer builds packages.
+
 Unofficial packages of the [Ladybird](https://ladybird.org) browser, built every week from upstream `master`. Ladybird doesn't publish binaries of its own before its alpha, and this repository fills that gap.
 
 ## Install
